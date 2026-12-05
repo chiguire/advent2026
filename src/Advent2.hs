@@ -12,7 +12,7 @@ import Data.Ord (Down(..))
 -- Answers
 advent2_1 = sum . zipDistances . parse $ input
 
-advent2_2 = sum . zipDistances . sortOn (Down . travel R) . parse $ input
+advent2_2 = sum . zipDistances . sortOn (Down . dist R) . parse $ input
 
 -- Code
 
